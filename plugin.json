@@ -1,0 +1,17 @@
+{
+  "name": "sal-channel-reseller-partner-enablement",
+  "displayName": "Enabling Reseller and Agency Partners with Co-Selling Playbooks (Trang bị bộ công cụ đồng bán hàng cho đối tác đại lý và Agency)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/sal-channel-reseller-partner-enablement",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Enabling Reseller and Agency Partners with Co-Selling Playbooks | Trang bị bộ công cụ đồng bán hàng cho đối tác đại lý và Agency - Xây dựng chương trình đối tác phân phối",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply sal-channel-reseller-partner-enablement (Trang bị bộ công cụ đồng bán hàng cho đối tác đại lý và Agency) to my current task",
+    "Validate inputs and checklist for sal-channel-reseller-partner-enablement"
+  ]
+}
